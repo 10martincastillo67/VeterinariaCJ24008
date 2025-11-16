@@ -1,0 +1,155 @@
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\VeterinariaApp.exe.config
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\VeterinariaApp.exe
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\VeterinariaApp.pdb
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\Google.Protobuf.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\MySql.Data.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Buffers.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Memory.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\ZstdSharp.dll
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\Google.Protobuf.pdb
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\Google.Protobuf.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\MySql.Data.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Buffers.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Memory.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.AssemblyReference.cache
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Form1.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Properties.Resources.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.GenerateResource.cache
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.CoreCompileInputs.cache
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\Veterina.361A761F.Up2Date
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.exe
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.pdb
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.exe.config
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.MainMenu.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudUsuarios.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.FrAgregarUsuario.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.FrmEditarCliente.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudClientes.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudMascotas.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudCitas.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudProductos.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudVentas.resources
+C:\Users\Darkslayer\source\repos\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.VerVentas.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\VeterinariaApp.exe.config
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\VeterinariaApp.exe
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\VeterinariaApp.pdb
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\Google.Protobuf.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\MySql.Data.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Buffers.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Memory.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\ZstdSharp.dll
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\Google.Protobuf.pdb
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\Google.Protobuf.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\MySql.Data.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Buffers.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Memory.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.AssemblyReference.cache
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.exe.config
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Form1.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.MainMenu.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Properties.Resources.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudCitas.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudClientes.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudMascotas.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudProductos.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudUsuarios.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudVentas.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.FrAgregarUsuario.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.FrmEditarCliente.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.VerVentas.resources
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.GenerateResource.cache
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.CoreCompileInputs.cache
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\Veterina.361A761F.Up2Date
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.exe
+C:\Users\Darkslayer\Desktop\VeterinariaApp\obj\Debug\VeterinariaApp.pdb
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\VeterinariaApp.exe.config
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\VeterinariaApp.exe
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\VeterinariaApp.pdb
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\BouncyCastle.Cryptography.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\Google.Protobuf.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\K4os.Hash.xxHash.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\MySql.Data.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Buffers.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.IO.Pipelines.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Memory.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Numerics.Vectors.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\ZstdSharp.dll
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\BouncyCastle.Cryptography.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\Google.Protobuf.pdb
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\Google.Protobuf.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\K4os.Hash.xxHash.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\MySql.Data.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Buffers.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.IO.Pipelines.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Memory.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Numerics.Vectors.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.AssemblyReference.cache
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Form1.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.MainMenu.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Properties.Resources.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudCitas.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudClientes.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudMascotas.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudProductos.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudUsuarios.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.CrudVentas.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.FrAgregarUsuario.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.FrmEditarCliente.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.Vistas_Forms.VerVentas.resources
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.GenerateResource.cache
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.CoreCompileInputs.cache
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.csproj.CopyComplete
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.exe
+D:\ING SISTEMAS INFORMATICOS\2025\CICLO II 2025\PROGRAMACION I\EVALUACIONES\PROYECTO DE DESARROLLO\Veterinaria App C#\VeterinariaApp\obj\Debug\VeterinariaApp.pdb
